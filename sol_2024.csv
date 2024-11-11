@@ -1,0 +1,291 @@
+Surname;First name;Cl.name;Class;Time;Pl;Points;SOL1;SOL2;SOL3;SOL4;SOL5;SOL6;SOL7;Sum;Average;ID
+Bačnar Tušar;Nace;OK Azimut;M10;0:14:09;1;25;25;;25;25;15;;25;100;25;1223
+Levpušček;Lan;OK Azimut;M10;;;;;25;20;20;25;;;90;22;1185
+Cankar;Teodor;ŠOK;M10;;;;20;;12;15;;;;47;16;1053
+Janšek Vodovnik;Gal;OK Slovenj Gradec;M10;0:34:44;2;20;;;;;20;;20;40;20;1237
+Ravnikar;Tine;OK Polaris;M10;;;;;;10;;12;;;22;11;1221
+Firm;Maks;OK Komenda;M10;;;;;20;*;;;;;20;20;1239
+Sabadin;Mitja;OK Azimut;M10;;;;;15;;;;;;15;15;1241
+Tratnik;Enej;OK Azimut;M10;;;;;;15;;;;;15;15;1242
+Rojc;Jaka;OK Polaris;M10;;;;;;;;;;;0;0;1215
+Mlakar;Oliver;OK Azimut;M10;wrongKat;;;*;*;*;*;*;;*;0;0;1229
+Bačnar Tušar;Aljoša;OK Azimut;M12;0:18:40;1;25;25;;25;15;25;;25;100;25;1122
+Bratuša;Jurij;MOK;M12;0:21:02;2;20;;20;7;20;20;25;20;85;21;1233
+Knavs;Urban;OK Komenda;M12;0:35:42;6;8;20;25;20;;15;;8;80;20;1206
+Sedej;Žiga;OK Azimut;M12;;;;12;15;15;;8;20;;62;16;925
+Kurtanjek;Lan;OK Azimut;M12;;;;10;10;10;25;;;;55;14;1134
+Šuc;Tin;OK Komenda;M12;0:27:17;3;15;;12;12;;;;15;39;13;1123
+Zajec;Oskar;OK Slovenj Gradec;M12;0:32:11;4;12;15;;;;7;;12;34;11;1218
+Ravnikar;Tadej;OK Polaris;M12;;;;;;8;;12;;;20;10;1207
+Rožič;Luka;OK Slovenj Gradec;M12;0:34:33;5;10;-;;;;10;;10;20;10;1160
+Bončina;Maj;OK Komenda;M12;;;;8;7;;;;;;15;8;1204
+Vrtnik;Oskar;OK Komenda;M12;;;;;8;;;;;;8;8;1209
+Čebul;Gašper;OK Komenda;M12;;;;;*;;;6;;;6;6;1240
+Gaber Raj;Tejo;OK Slovenj Gradec;M12;;;;;;;;;;;0;0;1106
+Sedej;Rok;OK Azimut;M14;0:33:13;2;20;;20;25;25;15;25;20;95;24;924
+Malus;Drejc;OK Komenda;M14;0:43:59;3;15;25;10;15;7;25;;15;80;20;895
+Prezelj;Mihej;OK Azimut;M14;;;;15;12;12;20;12;20;;67;17;1006
+Jarc;Val;OK Komenda;M14;0:45:29;5;10;20;25;6;;10;;10;65;16;1082
+Bratuša;Matija;MOK;M14;0:30:15;1;25;;6;8;10;3;15;25;58;14;1232
+Mlakar;Robi;OK Azimut;M14;1:01:11;6;8;12;8;20;12;;;8;52;13;1058
+Obid;Anže;OK Azimut;M14;0:44:58;4;12;8;15;7;15;4;;12;50;12;1004
+Kerševan;Matija;PD Ajdovščina;M14;;;;;;5;6;20;;;31;10;1188
+Andrejc;Aljoša;OK Slovenj Gradec;M14;;;;10;7;;;5;;;22;7;1017
+Kerševan;Matic;PD Ajdovščina;M14;;;;;;4;8;6;;;18;6;1187
+Tratnik;Ožbej;OK Azimut;M14;;;;;;10;;;;;10;10;1243
+Andrejc;Lenart;OK Slovenj Gradec;M14;;;;;;;;8;;;8;8;1063
+Tomažič;Anže ;PD Ajdovščina;M14;;;;;;;;7;;;7;7;1186
+Miheljak;Andraž;OK Slovenj Gradec;M14;;;;;;;;;;;0;0;981
+Breznik;Kosta;OK Slovenj Gradec;M14;;;;;;;;;;;0;0;1197
+Krahulec;Enej;OK Slovenj Gradec;M14;;;;;;;;;;;0;0;1238
+Kölner;Anže;OK Komenda;M16;0:39:22;1;25;25;20;15;25;;25;25;100;25;879
+Malus;Ožbej;OK Komenda;M16;0:40:02;2;20;10;25;25;-;25;;20;95;24;840
+Sedej;David;OK Azimut;M16;0:50:32;3;15;15;10;10;12;15;20;15;65;16;923
+Bizjak;Beno;OK Azimut;M16;mp;;;12;12;20;20;12;;-;64;16;1055
+Kurtanjek;Lovro;OK Azimut;M16;;;;20;15;12;15;;;;62;16;1112
+Bratuša;Vid;MOK;M16;mp;;;;8;7;10;20;15;-;53;13;1231
+Ferenc;Martin;OK Tivoli;M16;;;;;;8;;;;;8;8;975
+Erjavec;Jakob;OK Komenda;M16;;;;;;6;;;;;6;6;1177
+Miheljak;Tevž;OK Slovenj Gradec;M16;;;;;;;;;;;0;0;902
+Svetec;Staš;OK Slovenj Gradec;M16;;;;;;;;;;;0;0;997
+Lenart;Vidjan;OK Slovenj Gradec;M16;;;;;;;;;;;0;0;998
+Sedovnik;Žan;OK Slovenj Gradec;M16;;;;;;;;;;;0;0;1236
+Bizjak;Božo;OK Azimut;M18;1:14:14;1;25;25;;;25;25;;25;100;25;1007
+Bogataj;Rok;OK Azimut;M18;;;;;25;25;15;20;;;85;21;766
+Seljak;Jaka;OK Komenda;M18;1:39:54;2;20;20;15;20;10;15;25;20;85;21;884
+Hadalin;Jošt;OK Azimut;M18;;;;;20;;25;10;;;55;18;1169
+Gantar;Borut;OK Azimut;M18;;;;;;;12;12;;;24;12;920
+Kerševan;Aljaž;PD Ajdovščina;M18;;;;;;;;;;;0;0;1031
+Božič;Cene ;OK Azimut;M18;;;;;;;;;;;0;0;1199
+Jevševar;Martin;OK Brežice;M21A;;;;25;25;25;*;20;-;;95;24;585
+Pust;Tomaž;OK Komenda;M21A;1:09:51;1;25;20;20;12;20;10;25;25;90;22;893
+Šuc;Timotej;OK Komenda;M21A;1:23:31;2;20;12;12;8;;;;20;52;13;946
+Zupan;Tilen;OK Komenda;M21A;;;;15;7;15;;12;;;49;12;700
+Kavčič;Jure;OK Komenda;M21A;;;;;8;;25;15;;;48;16;901
+Škarabot;Matej;OK Polaris;M21A;;;;;;20;;25;;;45;22;132
+Draksler;Matjaž;ŠOK;M21A;;;;;15;;;;;;15;15;144
+Makarovič;Nejc;Kamniški OK;M21A;;;;;10;;;;;;10;10;1222
+Čufer;David;PD Ajdovščina;M21A;;;;;;10;;*;;;10;10;337
+Furman;Zoran;OK Slovenske Konjice;M21A;;;;;;;;8;;;8;8;5
+Kunc;Matevž;OK Tivoli;M21A;;;;;;;;;;;0;0;578
+Šalamun;Jan;OK Polaris;M21A;;;;;;;;;;;0;0;150
+Andrejc;David;OK Slovenj Gradec;M21B;0:50:38;1;25;;12;20;;25;;25;82;20;289
+Mikuž;Erik;OK Azimut;M21B;0:54:03;4;12;12;25;8;25;20;;12;82;20;1085
+Kostelac;Uroš;OK Komenda;M21B;0:52:33;2;20;15;20;15;;;;20;70;18;1202
+Jarc;Andrej;OK Komenda;M21B;;;;25;15;10;8;6;;;58;14;1086
+Kupnik;Tomaž;OK Azimut;M21B;1:06:57;6;8;10;10;12;6;10;25;8;57;14;1118
+Kurtanjek;Luka;OK Azimut;M21B;;;;8;6;5;20;;;;39;10;1135
+Mikuž;Denis;OK Azimut;M21B;1:00:14;5;10;7;-;7;7;15;;10;39;10;983
+Gladek;Peter;OK Azimut;M21B;;;;6;4;25;;;;;35;12;1182
+Kenda;Klemen;OK Azimut;M21B;;;;20;;;12;;;;32;16;1
+Prezelj;Rado;OK Azimut;M21B;;;;;1;2;4;3;20;;29;7;1139
+Uštar;Jure;OK Komenda;M21B;0:53:29;3;15;1;7;;;5;;15;28;7;944
+Levpušček;Peter;OK Azimut;M21B;;;;;5;;15;7;;;27;9;1181
+Bizjak;Boštjan;OK Azimut;M21B;1:12:22;7;7;5;3;3;10;4;;7;26;6;1107
+Mlakar;Tomaž;OK Azimut;M21B;1:29:08;9;5;4;;;5;8;;5;22;6;1147
+Kacin;Emil;OK Azimut;M21B;;;;;8;6;;;;;14;7;96
+Korenjak;Miha;OK Komenda;M21B;;;;;;;;12;;;12;12;225
+Sušnik;Rok;OK Azimut;M21B;1:26:14;8;6;3;2;-;;;;6;11;4;308
+Smrke;Rok;OK Komenda;M21B;;;;1;;4;;;;;5;2;1208
+Licardo;Dušan;OK Komenda;M21B;;;;2;;;;;;;2;2;1224
+Andrejc;Klemen;OK Slovenj Gradec;M21B;;;;;;;;;;;0;0;216
+Močnik;Griša;OK Polaris;M21B;;;;;;;;;;;0;0;321
+Drešček;Andraž;OK Azimut;M21B;;;;;;;;;;;0;0;481
+Cokan;Jan;OK Komenda;M21B;;;;;;;;;;;0;0;897
+Žižek;Rok;OK Azimut;M21B;;;;;;;;;;;0;0;1235
+Tušar;Peter;OK Azimut;M21E;1:34:34;3;15;;20;25;25;;;15;85;21;419
+Seljak;Luka;OK Komenda;M21E;1:20:48;1;25;20;;12;20;20;-;25;85;21;613
+Štanfel;Matjaž;OK Azimut;M21E;1:21:08;2;20;25;;;;25;;20;70;23;769
+Hvala;Gregor;OK Azimut;M21E;;;;15;;15;;15;25;;70;18;424
+Jonáš;Martin;OK Azimut;M21E;;;;;25;20;;;;;45;22;1234
+Bogovič;Vid;OK Brežice;M21E;1:43:37;4;12;;10;10;12;10;;12;44;11;47
+Pobega;Davor;OK Tivoli;M21E;2:25:50;6;8;12;7;-;10;;;8;37;9;1038
+Eržen;Boris;ŠOK;M21E;2:53:44;7;7;;;5;;*;20;7;32;11;559
+Gantar;Primož;OK Azimut;M21E;1:53:07;5;10;;;6;15;;;10;31;10;917
+Žnidaršič;Urban;OK Polaris;M21E;;;;;8;8;;8;;;24;8;1198
+Ferenc;Aleš;OK Tivoli;M21E;3:09:53;8;6;10;;3;;;;6;19;6;418
+Stanonik;Simon;OK Azimut;M21E;;;;;15;-;;;;;15;15;620
+Blaž;Matic;OK Komenda;M21E;;;;;12;;;;;;12;12;520
+Turk;Nejc;OK Komenda;M21E;;;;;;;*;12;;;12;12;701
+Soklič;Franci;OK Polaris;M21E;;;;;;4;;7;;;11;6;1173
+Kavčič;Domen;OK Komenda;M21E;;;;;;7;;;;;7;7;652
+Petrovič;Blaž;OK Polaris;M21E;;;;;;;;;;;0;0;70
+Andrejc;Žiga;OK Slovenj Gradec;M21E;;;;;;;;;;;0;0;470
+Bogataj;Mark;OK Azimut;M21E;;;;;;;;;;;0;0;677
+Poženel;Natan Maj;OK Komenda;M21E;;;;;;;;;;;0;0;873
+Pirnat;Tomaž;OK Slovenj Gradec;M21E;;;;;;;;;;;0;0;1131
+Boyadzhiev ml.;Ivan;MOK;M35;;;;;20;;25;25;25;;95;24;590
+Gavrilov;Igor;OK Komenda;M35;1:07:50;2;20;25;15;25;10;15;15;20;85;21;967
+Kölner;Blaž;OK Komenda;M35;1:07:10;1;25;20;25;;;;12;25;82;20;556
+Churkin;Sergey;OK Komenda;M35;1:19:51;3;15;7;10;4;20;20;20;15;75;19;1093
+Jevševar;Bojan;OK Brežice;M35;;;;12;6;7;12;8;10;;42;10;43
+Bačnar;Janko;OK Azimut;M35;;;;10;;8;6;12;;;36;9;104
+Kremžar;Tomaž;OK Komenda;M35;;;;15;8;12;;;;;35;12;910
+Skripko;Aleksei;OK Komenda;M35;1:32:18;4;12;5;;10;8;;;12;35;9;1226
+Sedej;Matej;OK Azimut;M35;1:43:34;5;10;8;4;5;7;6;7;10;32;8;108
+Petrovič;Dušan;OK Polaris;M35;;;;;-;20;;;8;;28;14;69
+Piltaver;Jaka;OK Brežice;M35;;;;;12;;15;;;;27;14;57
+Kračun;Rajko;Kamniški OK;M35;;;;;;15;;10;;;25;12;133
+Ficur;Maurizio;OK Komenda;M35;2:05:08;7;7;4;7;2;;4;;7;22;6;1165
+Cankar;Uroš;ŠOK;M35;;;;;5;3;5;7;;;20;5;1034
+Gantar;Kristjan;OK Azimut;M35;1:57:06;6;8;;;1;4;3;;8;16;4;918
+Kolman;Miran;Kamniški OK;M35;;;;;;6;;;;;6;6;123
+Močnik;Nejc;OK Azimut;M35;;;;6;;;;;;;6;6;190
+Ravnikar;Andraž;OK Polaris;M35;;;;;;-;;5;;;5;5;68
+Lebar;Daniel;OK Slovenske Konjice;M35;wrongKat;;;;;*;;;;*;0;0;6
+Rojc;Iztok;OK Polaris;M35;;;;;;;;;;;0;0;65
+Golja;Elio;OK Polaris;M35;;;;;;;;;;;0;0;664
+Pogorelčnik;Primož;OK Slovenj Gradec;M35;;;;;;;;;;;0;0;854
+Pritržnik;Tomaž;OK Slovenj Gradec;M35;;;;;;;;;;;0;0;957
+Lebar;Bojan;Kamniški OK;M35;;;;;;;;;;;0;0;1128
+Kotnik;Luka;OK Slovenj Gradec;M35;;;;;;;;;;;0;0;466
+Zupan;Gregor;OK Komenda;M45;1:08:09;4;12;25;;20;20;25;;12;90;22;712
+Dudić;Marko;OK Slovenj Gradec;M45;1:05:41;2;20;10;25;15;;;25;20;85;21;467
+Obid;Marko;OK Azimut;M45;1:18:13;5;10;20;15;8;15;20;;10;70;18;392
+Raj;Gregor;OK Slovenj Gradec;M45;1:06:52;3;15;12;;;25;15;;15;67;17;282
+Škarabot;Miha;OK Polaris;M45;1:22:24;7;7;15;20;12;;12;20;7;67;17;54
+Anderluh;Gregor;OK Polaris;M45;;;;;12;25;;;;;37;18;155
+Malus;Franc;OK Komenda;M45;1:55:30;8;6;7;6;5;10;10;;6;33;8;904
+Poljanšek;Aleš;OK Azimut;M45;0:58:16;1;25;;;;;;;25;25;25;176
+Jazbar;Jožko;OK Azimut;M45;;;;;10;6;;8;;;24;8;106
+Andrejc;Gregor;OK Slovenj Gradec;M45;;;;6;7;;;6;;;19;6;214
+Pavlič;Gregor;OK Azimut;M45;;;;;5;;12;;;;17;8;1145
+Seljak;Borut;OK Komenda;M45;1:20:54;6;8;8;;;*;;;8;16;8;721
+Kunc;Robert;OK Tivoli;M45;;;;;8;7;;;;;15;8;726
+Cimerman;Andrej;OK Polaris;M45;;;;;;10;;;;;10;10;444
+Pestotnik;Rok;OK Polaris;M45;;;;;;;;7;;;7;7;705
+Cokan;Samo;OK Slovenj Gradec;M45;;;;;;;;;;;0;0;217
+Miheljak;Blaž;OK Slovenj Gradec;M45;;;;;;;;;;;0;0;283
+Močnik;Silvij;OK Azimut;M55;;;;25;20;20;25;25;;;95;24;193
+Šalamun;Miro;OK Polaris;M55;0:52:58;1;25;;25;25;;;;25;75;25;2
+Smole;Dušan;OK Polaris;M55;1:01:24;3;15;12;12;7;;20;25;15;72;18;472
+Babič;Silvo;OK Komenda;M55;1:06:58;5;10;7;15;15;20;;;10;60;15;914
+Borštnik;Aleš;OK Tivoli;M55;1:16:47;6;8;15;8;10;15;;;8;48;12;24
+Bončina;Igor;OK Komenda;M55;1:00:24;2;20;;10;12;;;;20;42;14;98
+Korelc;Andrej;OK Komenda;M55;1:06:29;4;12;6;7;6;-;10;;12;35;9;756
+Čufer;Stanko;PD Ajdovščina;M55;;;;8;;8;12;*;;;28;9;336
+Benko;Robert;OK Polaris;M55;1:24:51;7;7;;;;;15;;7;22;11;409
+Foški;Valter;OK Polaris;M55;;;;20;;;;;;;20;20;58
+Zupan;Aleš;OK Polaris;M55;1:36:34;8;6;;;;;12;;6;18;9;55
+Kete;Ivo;PD Ajdovščina;M55;;;;10;;;;;;;10;10;412
+Radovan;Dalibor;OK Polaris;M55;;;;;;;;;;;0;0;148
+Nelson;Charles;OK Azimut;M65;1:01:25;1;25;15;25;15;;25;;25;90;22;643
+Sedej;Vlado;OK Azimut;M65;1:15:22;2;20;25;20;20;25;20;;20;90;22;118
+Lapajne;Janko;OK Azimut;M65;;;;20;15;25;20;15;;;80;20;105
+Pavlič;Zdenko;OK Azimut;M65;;;;;12;12;15;;;;39;13;1146
+Boyadzhiev;Ivan;MOK;M65;;;;;*;;12;;;;12;12;635
+Pirman;Srečo;ŠOK;M65;;;;;;;;;;;0;0;139
+Vodovnik;Mirko;OK Slovenj Gradec;M65;;;;;;;;;;;0;0;288
+Jarc;Neža;OK Komenda;Ž10;0:27:50;5;10;20;25;25;;25;;10;95;24;1180
+Raj;Ida Antonija;OK Slovenj Gradec;Ž10;0:21:33;1;25;15;;;25;20;;25;85;21;1105
+Eržen;Izabela;ŠOK;Ž10;0:32:15;6;8;25;;15;;10;25;8;75;19;1194
+Kostelac;Ula;OK Komenda;Ž10;0:24:37;3;15;10;12;20;;15;;15;62;16;1214
+Kostelac;Ela;OK Komenda;Ž10;0:22:52;2;20;12;15;12;;12;;20;59;15;1203
+Grmovšek;Tara;MOK;Ž10;0:25:02;4;12;;20;;;;;12;32;16;1230
+Markovič;Inga;OK Slovenj Gradec;Ž10;;;;;;;;;;;0;0;1125
+Prezelj;Timeja;OK Azimut;Ž12;;;;15;25;25;25;20;25;;100;25;1059
+Mlakar;Špela;OK Azimut;Ž12;0:23:01;1;25;25;20;12;20;25;;25;95;24;1138
+Bončina;Vianez;OK Komenda;Ž12;0:38:15;2;20;8;12;10;;;20;20;62;16;1193
+Kremžar;Katarina;OK Komenda;Ž12;;;;20;15;15;;;;;50;17;1089
+Smrke;Klara;OK Komenda;Ž12;;;;12;;20;;15;;;47;16;1213
+Pahor;Manca;OK Komenda;Ž12;;;;10;;;;;15;;25;12;1046
+Vodopija;Žana;OK Azimut;Ž12;;;;;;8;15;;;;23;12;1196
+Jazbar;Zana;OK Azimut;Ž12;;;;;;7;;12;;;19;10;1113
+Pestotnik Stres;Ana;OK Polaris;Ž12;;;;;;;;10;;;10;10;1210
+Rojc;Urša;OK Polaris;Ž12;;;;;;;;;;;0;0;1153
+Firm;Ela;OK Komenda;Ž12;;;;;;;;;;;0;0;154
+Bizjak;Julija;OK Azimut;Ž14;0:40:28;1;25;25;25;25;25;25;;25;100;25;1054
+Šuc;Teja;OK Komenda;Ž14;;;;20;20;20;;;;;60;20;1001
+Cankar;Tinkara;ŠOK;Ž14;;;;;;-;20;;;;20;20;1027
+Lenart;Vilina;OK Slovenj Gradec;Ž14;;;;;;;;20;;;20;20;344
+Poženel;Leila Ema;OK Komenda;Ž14;;;;;;15;;;;;15;15;1002
+Rojc;Žana;OK Polaris;Ž14;;;;;;;;;;;0;0;1152
+Eržen;Nika;OK Azimut;Ž16;;;;20;25;25;25;25;25;;100;25;984
+Jarc;Ajda;OK Komenda;Ž16;;;;25;20;20;;20;;;85;21;1029
+Gantar;Brina;OK Azimut;Ž16;0:49:28;1;25;;;15;20;15;;25;75;19;1003
+Raj;Lili Ivana;OK Slovenj Gradec;Ž16;;;;15;15;-;-;;;;30;15;949
+Andrejc;Miša;OK Slovenj Gradec;Ž16;;;;12;12;;;;;;24;12;1016
+Kerševan;Sara;PD Ajdovščina;Ž16;;;;;;12;;;;;12;12;1067
+Lončar;Naja;OK Komenda;Ž16;;;;;;-;;;;;0;0;885
+Kölner;Brina;OK Komenda;Ž18;;;;25;25;25;25;25;;;100;25;803
+Obid;Neža;OK Azimut;Ž18;1:05:54;1;25;20;;;20;20;;25;85;21;847
+Pestotnik Stres;Luna;OK Polaris;Ž18;;;;;;;;15;;;15;15;728
+Raj;Ema Pika;OK Slovenj Gradec;Ž18;;;;;;;15;;;;15;15;853
+Kunc;Mojca;OK Tivoli;Ž18;;;;;;;;;;;0;0;774
+Kern;Patricija;OK Komenda;Ž18;;;;;;;;;;;0;0;154
+Ravnikar;Monika;OK Komenda;Ž21A;;;;25;20;20;;20;;;85;22;357
+Pust;Karin;OK Komenda;Ž21A;;;;15;25;25;;;;;65;22;837
+Jevševar;Jedert;OK Brežice;Ž21A;;;;20;;;;25;;;45;22;46
+Škarabot;Anja;OK Polaris;Ž21A;;;;;;;;;;;0;0;399
+Guštin;Katja;OK Polaris;Ž21A;;;;;;*;;*;;;0;0;407
+Razpet;Tajda;OK Azimut;Ž21A;;;;;;;;;;;0;0;1009
+Štanfel;Urša;OK Azimut;Ž21B;0:57:23;1;25;25;;;;25;;25;75;25;117
+Zavašnik;Nika;OK Komenda;Ž21B;1:14:09;4;12;20;;25;;12;;12;69;17;1201
+Leskovec;Maja;OK Azimut;Ž21B;;;;;15;20;15;15;;;65;16;1183
+Obid;Maja;OK Azimut;Ž21B;1:25:53;5;10;6;6;15;25;8;;10;58;14;933
+Kmetec;Tanja;Kamniški OK;Ž21B;1:37:42;7;7;4;8;4;10;3;25;7;50;12;1103
+Malus;Marta;OK Komenda;Ž21B;;;;2;20;10;8;10;;;48;12;982
+Kalan Uštar;Katja;OK Komenda;Ž21B;1:08:33;3;15;5;7;1;20;5;;15;47;12;1217
+Sedej;Katarina;OK Azimut;Ž21B;1:37:07;6;8;7;-;7;;2;20;8;42;10;992
+Plavčak;Ana;ŠOK;Ž21B;0:57:48;2;20;;;12;;;;20;32;16;401
+Tušar;Tina;OK Azimut;Ž21B;2:18:17;8;6;;;3;;20;;6;29;10;1121
+Prezelj;Klavdija;OK Azimut;Ž21B;;;;1;;1;7;4;15;;27;7;1070
+Pogačar Kostelac;Anja;OK Komenda;Ž21B;;;;8;10;1;;7;;;26;6;1225
+Draksler;Alja;ŠOK;Ž21B;;;;;25;;;;;;25;25;405
+Smrke;Urša ;OK Komenda;Ž21B;;;;10;;5;;6;;;21;7;1212
+Zupan;Lara;OK Komenda;Ž21B;;;;;12;8;;;;;20;10;762
+Gombač Šuc;Elena;OK Komenda;Ž21B;;;;12;;6;;;;;18;9;945
+Čufer;Darja;PD Ajdovščina;Ž21B;;;;3;;1;12;1;;;17;4;1216
+Močnik;Petra;OK Komenda;Ž21B;;;;15;;;;;;;15;15;1178
+Mezga;Tanja;OK Slovenj Gradec;Ž21B;;;;*;;2;;;;;2;2;639
+Cankar;Maja;ŠOK;Ž21B;;;;;;*;*;;;;0;0;1052
+Šoster;Katka;OK Slovenj Gradec;Ž21B;;;;;;;;;;;0;0;1091
+Zajc Mlakar;Vesna;OK Azimut;Ž21B;;;;;;;;;;;0;0;1228
+Eržen;Nea;OK Azimut;Ž21E;;;;25;25;20;;15;25;;95;24;597
+Jezeršek;Polona;OK Komenda;Ž21E;;;;20;15;25;15;20;20;;85;21;715
+Flerin Drevenšek;Mojca;Kamniški OK;Ž21E;;;;15;20;12;20;25;15;;80;20;82
+Pogačar;Ana Pia;OK Komenda;Ž21E;1:30:04;1;25;12;12;15;;-;;25;64;16;515
+Razpet;Deja;OK Azimut;Ž21E;;;;10;10;;25;;;;45;15;733
+Gantar;Lara;OK Azimut;Ž21E;1:37:26;2;20;8;7;;;;;20;35;12;673
+Ravnikar;Nika;OK Komenda;Ž21E;2:14:42;3;15;;3;8;;;;15;26;9;441
+Leban;Manja;OK Azimut;Ž21E;;;;;;7;8;10;;;25;8;783
+Jeram;Nuša;OK Azimut;Ž21E;;;;;8;-;;12;;;20;10;421
+Zavrl;Zala;OK Komenda;Ž21E;;;;;6;;12;;;;18;9;513
+Tušar;Teja;OK Azimut;Ž21E;;;;;5;;10;;;;15;8;735
+Serženta Seljak;Zala;OK Azimut;Ž21E;;;;;4;10;;;;;14;7;936
+Bogataj;Pia;OK Azimut;Ž21E;;;;7;;;;;;;7;7;1119
+Sluga;Neža;OK Polaris;Ž21E;;;;6;;;;;;;6;6;1096
+Foški;Brina;OK Polaris;Ž21E;;;;*;;;;;;;0;0;128
+Golja;Tajda;OK Polaris;Ž21E;;;;*;;;;;;;0;0;129
+Poljanšek;Nika;OK Azimut;Ž21E;;;;;;;;;;;0;0;257
+Babič;Katja;OK Komenda;Ž21E;;;;;;;;;;;0;0;818
+Mohorič;Lana;OK Azimut;Ž21E;;;;;;;;;;;0;0;1076
+Gnezda;Neža;OK Azimut;Ž21E;;;;;;;;;;;0;0;1111
+Pribaković Borštnik;Ana;OK Tivoli;Ž35;0:57:56;2;20;25;15;25;20;25;25;20;100;25;23
+Jarc;Martina;OK Komenda;Ž35;0:53:59;1;25;12;25;15;25;8;;25;90;22;1032
+Hribar;Anica;OK Brežice;Ž35;;;;20;20;20;*;12;20;;80;20;44
+Hacin Kölner;Irena;OK Komenda;Ž35;1:26:01;5;10;10;10;;15;20;;10;55;14;630
+Kmetec;Barbara;Kamniški OK;Ž35;1:07:28;3;15;15;8;12;10;10;12;15;54;14;667
+Flerin Drevenšek;Suzana;Kamniški OK;Ž35;;;;8;12;7;;15;;;42;10;316
+Raj;Nastja;OK Slovenj Gradec;Ž35;1:09:19;4;12;6;7;10;12;7;;12;41;10;203
+Bončina;Abigael Vanessa;OK Komenda;Ž35;mp;;;3;-;6;;;15;-;24;8;931
+Balažič;Petja;OK Slovenj Gradec;Ž35;;;;7;6;8;;;;;21;7;294
+Visinski Andrejc;Maja;OK Slovenj Gradec;Ž35;;;;4;;;;6;;;10;5;229
+Lovrec;Valerija;OK Polaris;Ž35;;;;5;;;;;;;5;5;678
+Foški;Mojca;OK Polaris;Ž35;;;;*;;;;;;;0;0;59
+Zupan;Romana;OK Komenda;Ž45;1:11:03;1;25;15;15;25;15;20;;25;85;21;713
+Žižek;Saša;OK Azimut;Ž45;1:14:04;2;20;20;20;12;10;25;;20;85;21;110
+Vuga Seljak;Alenka;OK Komenda;Ž45;mp;;;25;25;10;20;-;;-;80;20;612
+Pust;Petra;OK Komenda;Ž45;1:42:16;3;15;-;12;20;12;;25;15;72;18;892
+Prosen;Maja;OK Komenda;Ž45;;;;12;8;15;;15;20;;62;16;232
+Gantar;Damjana;OK Azimut;Ž45;1:51:45;4;12;;;8;25;12;;12;57;14;919
+Škarabot;Alenka;OK Polaris;Ž45;;;;*;10;;;10;;;20;10;462
+Balažič;Irena;OK Slovenj Gradec;Ž45;;;;10;;;;;;;10;10;298
+Gorjup Poženel;Darja;OK Komenda;Ž45;;;;;;7;;;;;7;7;1025
+Anžur;Andreja;OK Tivoli;Ž45;;;;;;;;;;;0;0;4
+Poljanšek;Marjanca;OK Azimut;Ž45;;;;;;;;;;;0;0;188
+Benigar;Lidija;Kamniški OK;Ž45;;;;;;;;;;;0;0;277
+Kordiš Miheljak;Urška;OK Slovenj Gradec;Ž45;;;;;;;;;;;0;0;465
+Pogorevčnik;Olga;OK Slovenj Gradec;Ž45;;;;;;;;;;;0;0;958
+Fras;Tina;OK Slovenj Gradec;Ž45;;;;;;;;;;;0;0;1000
+Vodlan;Darja;OK Polaris;Ž45;;;;*;;;;;;;0;0;1051
